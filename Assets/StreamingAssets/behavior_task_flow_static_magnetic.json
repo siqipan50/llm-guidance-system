@@ -1,0 +1,26 @@
+{
+  "experimentId": "static_magnetic_field",
+  "sceneName": "Static_Magnetic_Field",
+  "steps": [
+    {
+      "stepId": "S1",
+      "goal": "Pick up or begin moving the solenoid toward the charge box.",
+      "actorObjectNameContains": "Solenoid",
+      "expectedActionType": "transform_moved"
+    },
+    {
+      "stepId": "S2",
+      "goal": "Immerse the solenoid into the charge box.",
+      "actorObjectNameContains": "Solenoid",
+      "targetObjectNameContains": "Chargebox",
+      "expectedActionType": "trigger_enter"
+    },
+    {
+      "stepId": "S3",
+      "goal": "Observe the visualization cube after the solenoid enters the area.",
+      "actorObjectNameContains": "Solenoid",
+      "targetObjectNameContains": "Visualization_Cube",
+      "expectedActionType": "trigger_enter"
+    }
+  ]
+}

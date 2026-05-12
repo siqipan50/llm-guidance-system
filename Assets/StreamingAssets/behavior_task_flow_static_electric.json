@@ -1,0 +1,41 @@
+{
+  "experimentId": "static_electric_field",
+  "sceneName": "Static_Electric_Field",
+  "steps": [
+    {
+      "stepId": "S1",
+      "goal": "Use the charge box to set the state of an electrostatic object.",
+      "actorObjectNameContainsAny": ["Sphere", "Wire", "Plane"],
+      "targetObjectNameContainsAny": ["Chargebox", "Chargebox (1)", "Up", "Down"],
+      "expectedActionType": "trigger_enter"
+    },
+    {
+      "stepId": "S2",
+      "goal": "Move a charged object into the electric field visualization area.",
+      "actorObjectNameContainsAny": ["Sphere", "Wire", "Plane"],
+      "targetObjectNameContains": "Cube",
+      "expectedActionType": "trigger_enter"
+    },
+    {
+      "stepId": "S3",
+      "goal": "Use the charge box to set the state of a second electrostatic object.",
+      "actorObjectNameContainsAny": ["Sphere", "Wire", "Plane"],
+      "targetObjectNameContainsAny": ["Chargebox", "Chargebox (1)", "Up", "Down"],
+      "expectedActionType": "trigger_enter"
+    },
+    {
+      "stepId": "S4",
+      "goal": "Move the second configured electrostatic object into the electric field visualization area.",
+      "actorObjectNameContainsAny": ["Sphere", "Wire", "Plane"],
+      "targetObjectNameContains": "Cube",
+      "expectedActionType": "trigger_enter"
+    },
+    {
+      "stepId": "S5",
+      "goal": "Change or compare charge state by returning a configured object to a charge box.",
+      "actorObjectNameContainsAny": ["Sphere", "Wire", "Plane"],
+      "targetObjectNameContainsAny": ["Chargebox", "Chargebox (1)", "Up", "Down"],
+      "expectedActionType": "trigger_enter"
+    }
+  ]
+}

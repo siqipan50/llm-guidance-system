@@ -1,0 +1,20 @@
+{
+  "experimentId": "wave_polarization",
+  "sceneName": "Wave_Polarization",
+  "steps": [
+    {
+      "stepId": "S1",
+      "goal": "Place the linear polarizer into the wave observation cube.",
+      "actorObjectNameContainsAny": ["LinearPolarizer", "111"],
+      "targetObjectNameContains": "Cube",
+      "expectedActionType": "trigger_enter"
+    },
+    {
+      "stepId": "S2",
+      "goal": "Place the quarter-wave plate into the wave observation cube after the linear polarizer.",
+      "actorObjectNameContains": "QuarterPlate",
+      "targetObjectNameContains": "Cube",
+      "expectedActionType": "trigger_enter"
+    }
+  ]
+}
