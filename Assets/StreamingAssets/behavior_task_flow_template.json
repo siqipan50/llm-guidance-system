@@ -1,0 +1,26 @@
+{
+  "experimentId": "replace_with_experiment_id",
+  "sceneName": "Replace_With_Unity_Scene_Name",
+  "steps": [
+    {
+      "stepId": "S1",
+      "goal": "Describe the first required learner action.",
+      "actorObjectNameContains": "ObjectNamePart",
+      "expectedActionType": "transform_moved"
+    },
+    {
+      "stepId": "S2",
+      "goal": "Describe a step that can be completed by one of several object types.",
+      "actorObjectNameContainsAny": ["ObjectA", "ObjectB", "ObjectC"],
+      "targetObjectNameContains": "TargetObjectNamePart",
+      "expectedActionType": "trigger_enter"
+    },
+    {
+      "stepId": "S3",
+      "goal": "Describe the final observation or confirmation step.",
+      "actorObjectNameContainsAny": ["ObjectA", "ObjectB", "ObjectC"],
+      "targetObjectNameContains": "VisualizationObjectNamePart",
+      "expectedActionType": "trigger_enter"
+    }
+  ]
+}
